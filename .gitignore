@@ -1,0 +1,10 @@
+# Environment file
+config/env.php
+
+# Optional
+/vendor/
+/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
